@@ -14,3 +14,35 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** Makefile
+- **Last updated:** 2025-10-31
+- **License:** no license file yet
+
+### Project structure
+
+- `.gitignore`
+- `.metadata`
+- `analysis_options.yaml`
+- `android/`
+- `assets/`
+- `ios/`
+- `lib/`
+- `linux/`
+- `macos/`
+- `pubspec.lock`
+- `pubspec.yaml`
+- `test/`
+- `test_project/`
+- `web/`
+- `windows/`
+
+### Getting started
+
+```bash
+flutter pub get
+flutter run
+```
